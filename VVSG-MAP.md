@@ -88,16 +88,16 @@ manuals.
 | --- | --- | --- | --- |
 | 3.1.6-A, -B, -E, -P | um:system-maintenance/ | Full | |
 | 3.1.6-C Maintenance viewpoint | system-overview/ | Full via TDP | |
-| 3.1.6-D Equipment overview details | hardware and function pages | Partial | Memory handling and power conversion thin |
+| 3.1.6-D Equipment overview details | hardware and function pages; vxmark-function.md (Data Handling) | Partial | Memory handling thin except VxMark; power conversion thin |
 | 3.1.6-F Preventive maintenance procedures | um: device maintenance manuals; um:backup-and-restore.md | Partial | No personnel numbers per task |
-| 3.1.6-G Troubleshooting procedure details | um: error message and FAQ pages | Partial | No upgrade coordination or personnel |
+| 3.1.6-G Troubleshooting procedure details | um: error message and FAQ pages; um:vxmark-maintenance-manual.md (Troubleshooting) | Partial | VxMark covers upgrade coordination; other devices have no upgrade coordination or personnel |
 | 3.1.6-H Special equipment | um: maintenance manuals | Partial | No statement that none is needed |
 | 3.1.6-I Parts and materials | um:supply-list.md; um:approved-parts-list.md | Full | |
 | 3.1.6-J Approved parts list | um:approved-parts-list.md | Partial | No quantities or size/value columns |
 | 3.1.6-K, -L Marking devices, approved manufacturers | um:approved-parts-list.md; um:supply-list.md | Full | Pen color conflict: black vs black or blue |
 | 3.1.6-M, -N Ballot stock | paper-ballot-specifications.md; bubble and summary ballot pages | Full | |
 | 3.1.6-O Printer paper specification | um:approved-parts-list.md; um: maintenance manuals; paper-ballot-specifications.md | Full | |
-| 3.1.6-Q Maintenance support and spares | um: maintenance manuals; safety-security-privacy-and-continuity-of-operation.md | Partial | No spare-device or personnel counts; VxMark manual has no spares section |
+| 3.1.6-Q Maintenance support and spares | um: maintenance manuals; safety-security-privacy-and-continuity-of-operation.md | Partial | No spare-device or personnel counts |
 
 ### 3.1.7 Training (user manual)
 
