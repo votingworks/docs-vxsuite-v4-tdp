@@ -97,7 +97,7 @@ manuals.
 | 3.1.6-K, -L Marking devices, approved manufacturers | um:approved-parts-list.md; um:supply-list.md | Full | Pen color conflict: black vs black or blue |
 | 3.1.6-M, -N Ballot stock | paper-ballot-specifications.md; bubble and summary ballot pages | Full | |
 | 3.1.6-O Printer paper specification | um:approved-parts-list.md; um: maintenance manuals; paper-ballot-specifications.md | Full | |
-| 3.1.6-Q Maintenance support and spares | um: maintenance manuals; safety-security-privacy-and-continuity-of-operation.md | Partial | No spare-device or personnel counts; VxMark manual has no spares section |
+| 3.1.6-Q Maintenance support and spares | um: maintenance manuals; safety-security-privacy-and-continuity-of-operation.md | Partial | No spare-device or personnel counts |
 
 ### 3.1.7 Training (user manual)
 
