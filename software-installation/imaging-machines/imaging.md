@@ -3,7 +3,7 @@
 First, prepare USB drives for imaging, following the instructions under [preparing-usb-drives-for-imaging.md](preparing-usb-drives-for-imaging.md "mention"). Then follow these steps:
 
 1. Power off the machine.
-2. Insert the vx-iso USB drive into the system. If this is a VxMarkScan or a VxScan, connect a keyboard as well. If there are not enough ports available, use a USB hub as provided by VotingWorks.
+2. Insert the vx-iso USB drive into the system. If this is a VxMark, a VxMarkScan, or a VxScan, connect a keyboard as well. If there are not enough ports available, use a USB hub as provided by VotingWorks.
 3. Power on the machine to begin booting vx-iso.
    1. VotingWorks systems boot from the USB drive by default. If a system does not, select the USB drive from a BIOS or Boot Menu. For central system components, access the Boot Menu by pressing F9 during the boot sequence. For other components, contact VotingWorks for assistance.
 
