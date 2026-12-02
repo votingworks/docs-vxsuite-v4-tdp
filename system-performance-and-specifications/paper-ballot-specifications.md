@@ -22,6 +22,19 @@ VxSuite supports a wide range of paper for hand-marked bubble ballots. Paper mus
 * **Scale:** 100%—all VotingWorks ballot PDFs must be printed at 100% scale. Any print scale deviation will render the ballot imprecisely.
 * **Print Run Size:** follow the print vendor's established best practices for quality assurance. In the absence of a vendor recommendation, VotingWorks recommends that print runs are a consistent size of 500–1,000 sheets — consistency eases ballot accounting and the moderate size allows for semi-frequent quality checks.
 
+### VxPrint
+
+VxPrint prints bubble ballots on demand on its laser printer, using typical printer paper. Shorter, standard lengths such as letter and legal can usually be bought off-the-shelf. Longer lengths must usually be purchased to size. The paper used must be within the following ranges:
+
+* **Width:** 8.5 in.
+* **Length:** 11, 14, 17, 18, 19, 20, or 22 in.
+* **Weight:** 105–120 gsm, equivalent to 28# or 32# bond paper
+* **Coating:** uncoated
+* **Opacity:** >90%
+* **Color:** white or any pastel color ≥70 brightness. Contrast ratio of printed black text is 21:1 for white paper and will exceed 10:1 on other paper colors of specified brightness.
+
+In short, ballots printed by VxPrint have the same paper requirements as bubble ballots except for the lower maximum paper weight due to the specifications of the laser printer.
+
 ## Ballot-Marking Device Ballots
 
 ### VxMarkScan
