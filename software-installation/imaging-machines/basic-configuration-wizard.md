@@ -32,7 +32,7 @@ Insert a USB drive into the machine. Press enter once you've done so.
 
 Insert a USB drive designated for this purpose, referred to below as the VxCertifier USB drive.
 
-After the VxCertifier USB drive is inserted, a certificate signing request, `csr-<machine-id>.pem`, is written to the `certs/` directory on it. On VxAdmin and VxCentralScan, a second certificate signing request, `csr-<machine-id>-strongswan.pem`, is also written there, for the certificate that authenticates local network connections (see [networking.md](../../system-security-auditing-and-logging/system-security-architecture/networking.md "mention")). Both requests are written on every VxAdmin and VxCentralScan, whether or not local networking is turned on later in the wizard. The wizard then displays this prompt:
+After the VxCertifier USB drive is inserted, a certificate signing request, `csr-<machine-id>.pem`, is written to the `certs/` directory on it. For VxAdmin and VxCentralScan, a second certificate signing request, `csr-<machine-id>-strongswan.pem`, is also written there, for the certificate that authenticates local network connections (see [networking.md](../../system-security-auditing-and-logging/system-security-architecture/networking.md "mention")). Both requests are written for every VxAdmin and VxCentralScan, whether or not local networking is turned on later in the wizard. The wizard then displays this prompt:
 
 {% code overflow="wrap" %}
 ```
@@ -42,11 +42,10 @@ Remove the USB drive, take it to VxCertifier, and bring it back to this machine 
 
 Because the machine is certified at a facility other than a VotingWorks facility, the USB drive cannot be taken to VxCertifier, the VotingWorks certification terminal. Use the following remote certification process instead:
 
-1. Remove the VxCertifier USB drive and find the `csr-<machine-id>.pem` file inside the `certs/` directory on it. On VxAdmin and VxCentralScan, also find the `csr-<machine-id>-strongswan.pem` file in the same directory.
+1. Remove the VxCertifier USB drive and find the `csr-<machine-id>.pem` file inside the `certs/` directory on it. For VxAdmin and VxCentralScan, also find the `csr-<machine-id>-strongswan.pem` file in the same directory.
 2. Share the certificate signing request file or files with VotingWorks. These files do not contain any private information, so they can be shared over the internet, e.g., via email.
-3. Wait for VotingWorks to prepare a certificate from each request and send it back: a `cert-<machine-id>.pem` file, and on VxAdmin and VxCentralScan, a `cert-<machine-id>-strongswan.pem` file as well. These files also do not contain any private information, so they can be shared over the internet.
-4. Copy the `cert-<machine-id>.pem` file, and on VxAdmin and VxCentralScan the `cert-<machine-id>-strongswan.pem` file, onto the VxCertifier USB drive, in the same `certs/` directory that contained the certificate signing requests.
-   * On VxAdmin and VxCentralScan, both certificate files must be in `certs/`. If only `cert-<machine-id>.pem` is present, the step exits with an error and the machine is not certified.
+3. Wait for VotingWorks to prepare a certificate from each request and send it back: a `cert-<machine-id>.pem` file, and for VxAdmin and VxCentralScan, a `cert-<machine-id>-strongswan.pem` file as well. These files also do not contain any private information, so they can be shared over the internet.
+4. Copy the `cert-<machine-id>.pem` file, and for VxAdmin and VxCentralScan the `cert-<machine-id>-strongswan.pem` file, onto the VxCertifier USB drive, in the same `certs/` directory that contained the certificate signing requests.
 5. Re-insert the USB drive into the machine and press Enter. The wizard continues.
 
 On VxAdmin, the next step is to program the first system administrator card. Record the displayed PIN.
@@ -61,6 +60,6 @@ Should local networking be enabled? (y/n)
 ```
 {% endcode %}
 
-Enter `y` to turn on local networking, on VxAdmin for multi-station adjudication or on VxCentralScan for sending cast vote records (CVRs) to a host VxAdmin. Enter `n` for a machine that does not use local networking. The setting persists across software installations, and VotingWorks can change it later from the vendor menu's "Toggle Local Network State" option. How local network connections are restricted and authenticated is described in [networking.md](../../system-security-auditing-and-logging/system-security-architecture/networking.md "mention").
+Enter `y` to turn on local networking, on VxAdmin for multi-station adjudication or on VxCentralScan for sending cast vote records (CVRs) to a host VxAdmin. Enter `n` for a machine that does not use local networking. The setting persists across software installations, and VotingWorks can change it later. How local network connections are restricted and authenticated is described in [networking.md](../../system-security-auditing-and-logging/system-security-architecture/networking.md "mention").
 
 On other machines, no steps remain after the machine cert. After the last step, the wizard prompts to reboot, and the machine reboots into the application.
