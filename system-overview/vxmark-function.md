@@ -192,31 +192,3 @@ If the printer detects low toner, a warning is displayed but printing is not blo
 {% hint style="info" %}
 VxMark can only connect with one printer at a time and always connects with the first attached printer.
 {% endhint %}
-
-## Data Handling
-
-VxMark stores data on its solid state drive and reads and writes data only through its USB port and printer (VVSG 2.0 3.1.6-D.5, D.6).
-
-### Data in Memory
-
-VxMark stores the following on its solid state drive:
-
-* The election package it was configured with, including the election definition, system settings, translations, and audio files
-* Its election session state: the selected polling place, the ballot mode, the polls state, the printed ballot count, and settings an election manager changes on VxMark, such as the Barcode Activation Mode
-* The results of diagnostic tests
-* Log events
-
-Voter selections are held only in memory during a voting session and are not stored, as described in [#voter-privacy](vxmark-function.md#voter-privacy "mention"). Unconfiguring VxMark removes the election package and the election session state.
-
-### Data Input and Output
-
-Each data transfer is initiated by a user action:
-
-* **Election package:** An election manager configures VxMark by inserting a USB drive holding a signed election package exported from VxAdmin. VxMark verifies the package's signature before importing it.
-* **Printed ballots:** VxMark prints a voted ballot when the voter selects to print it at the end of a voting session, and a blank ballot when a poll worker prints a blank ballot (see [#blank-ballot-printing](vxmark-function.md#blank-ballot-printing "mention")).
-* **Logs:** An election manager or system administrator saves logs to a USB drive.
-* **Readiness report:** An election manager or system administrator saves the readiness report to a USB drive from the diagnostics interface.
-
-{% hint style="info" %}
-**User Manual Reference:** [Retaining and Removing Files - VxMark](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxmark/retaining-and-removing-files "mention")
-{% endhint %}

@@ -88,9 +88,9 @@ manuals.
 | --- | --- | --- | --- |
 | 3.1.6-A, -B, -E, -P | um:system-maintenance/ | Full | |
 | 3.1.6-C Maintenance viewpoint | system-overview/ | Full via TDP | |
-| 3.1.6-D Equipment overview details | hardware and function pages; vxmark-function.md (Data Handling) | Partial | Memory handling thin except VxMark; power conversion thin |
+| 3.1.6-D Equipment overview details | hardware and function pages | Partial | Memory handling and power conversion thin |
 | 3.1.6-F Preventive maintenance procedures | um: device maintenance manuals; um:backup-and-restore.md | Partial | No personnel numbers per task |
-| 3.1.6-G Troubleshooting procedure details | um: error message and FAQ pages; um:vxmark-maintenance-manual.md (Troubleshooting) | Partial | VxMark covers upgrade coordination; other devices have no upgrade coordination or personnel |
+| 3.1.6-G Troubleshooting procedure details | um: error message and FAQ pages | Partial | No upgrade coordination or personnel |
 | 3.1.6-H Special equipment | um: maintenance manuals | Partial | No statement that none is needed |
 | 3.1.6-I Parts and materials | um:supply-list.md; um:approved-parts-list.md | Full | |
 | 3.1.6-J Approved parts list | um:approved-parts-list.md | Partial | No quantities or size/value columns |
