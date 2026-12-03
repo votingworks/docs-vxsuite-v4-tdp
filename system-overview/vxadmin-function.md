@@ -121,7 +121,7 @@ $$
 
 The same formula also applies to all results generated from scanned ballots. If a vote-for-three contest is overvoted, it is considered three overvotes. If the contest tallies entered by the user are incomplete or invalid, the user is presented with warning messages.
 
-In most cases, the ballot count will be the same across all contests. In some jurisdictions it is possible for different contests to have different ballot counts if, for example, someone votes on a ballot without local contests. In these cases, the user can override the ballot count on an individual contest basis.
+In most cases, the ballot count will be the same across all contests. In some jurisdictions it is possible for different contests to have different ballot counts if, for example, someone votes on a ballot without local contests. For this reason, the user enters a ballot count for each contest. To save the user from re-entering the same count, each contest's ballot count is prefilled with the count entered for the previous contest, and the user changes it only where it differs. The ballot count of the first contest is the ballot count of the manual tally as a whole, which appears in the list of manual tallies and in reports.
 
 Unofficial write-in candidates can also be allocated votes in manual tallies and new unofficial write-in candidates can be added directly from the manual tallies interface.
 
