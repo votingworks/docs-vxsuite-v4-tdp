@@ -14,6 +14,10 @@
 * Standard primary elections, in which each political subdivision has a ballot style for each party included in the primary. These elections may be either "open" or "closed" primaries, depending on the jurisdiction's rules on how voters choose a party or ballot. Maps to `closed-primary` in the VxSuite election definition.
 * Consolidated ballot open primary elections, in which each political subdivision has a single ballot style that contains primary contests from multiple parties. The voter votes in no more than one party's set of contests on the ballot. The purpose of a consolidated primary ballot is, in part, to allow the voter to privately choose their party. Maps to `open-primary` in the VxSuite election definition.
 
+### Supported Election Options
+
+* Ballot Rotation, in which the order of candidate names in a given contest varies in an attempt to reduce bias. This practice varies by state.
+
 ## Supported Languages
 
 * English
