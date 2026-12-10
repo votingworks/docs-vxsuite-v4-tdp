@@ -4,7 +4,7 @@
 
 The basic structure of the tally reports printed from VxAdmin is similar to the [polls opened and closed reports](../vxscan-polls-reports.md) printed from VxScan.
 
-<figure><img src="../../.gitbook/assets/vxadmin-full-election-tally-report-printed.png" alt="Printed full election tally report with certification signature lines, ballot count and results for each contest" width="375"><figcaption><p>Full election tally report</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/vxadmin-full-election-tally-report-printed.png" alt="Printed full election tally report with ballot count and results for each contest" width="375"><figcaption><p>Full election tally report</p></figcaption></figure>
 
 ## Filtered and Grouped Reports
 
