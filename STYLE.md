@@ -13,9 +13,14 @@ cite it. IDs are permanent: a new rule takes the next free number in its
 section, and a removed rule's ID is never reused. Each rule states one
 thing; an exception is part of the rule. The Guidance section at the end
 explains the reasons behind rules and covers judgment calls; it is advice,
-not something to flag. Claude and GitBook's Agent both review against this
-file, which is the only copy: after changing it, re-import it into the
-GitBook site's style guide.
+not something to flag.
+
+**Where this guide lives.** Its source is
+[`STYLE.md`](https://github.com/votingworks/docs-vxsuite-v4-tdp/blob/main/STYLE.md)
+in the `docs-vxsuite-v4-tdp` repository, which Claude reviews against. The
+GitBook site's style guide, which GitBook's Agent reviews against, is an
+import of that file. Change the guide in the repository, then re-import it
+into GitBook.
 
 ## Structure
 
@@ -172,7 +177,8 @@ GitBook site's style guide.
 - **TDP-701** Link a whole page by GitBook mention.
 - **TDP-702** Link a section by a relative link with an anchor.
 - **TDP-703** Links to source code are pinned to the release tag the TDP
-  documents (currently `v4.1.1`), never `main`.
+  documents (currently `v4.1.1`), never `main`. Exception: this guide's
+  link to its own source, `STYLE.md`, which stays on `main`.
 - **TDP-704** Links into `docs-vxsuite-v4` (datasheets, reports, risk
   assessment) stay on `main`.
 - **TDP-705** Descriptive link text, not "here" or a bare URL.
@@ -261,7 +267,8 @@ Advice and reasons, not rules to flag.
   their default values (TDP-306).
 - **Pinned links** (TDP-703) move to a new release tag all together.
   `docs-vxsuite-v4` stays on `main` because that repository has no release
-  tags.
+  tags. This guide's link to `STYLE.md` stays on `main` because `main` is
+  where the guide is changed.
 - **Screenshots come from the gallery.** The screenshots workflow keeps
   files named by gallery ID current (TDP-811). The user manual has the
   step-by-step screenshots (TDP-802).
