@@ -136,8 +136,8 @@ into GitBook.
 - **TDP-509** The Oxford comma: "VxAdmin, VxCentralScan, and VxPrint".
 - **TDP-510** "e.g.," and "i.e.," with a comma.
 - **TDP-511** An em dash without spaces in prose:
-  "VxMarkScan is not a tabulator—the cast ballots". Not a hyphen or an en dash with
-  spaces around it: "not a tabulator - the cast ballots".
+  "VxMarkScan is not a tabulator—the cast ballots". Not a hyphen or an en
+  dash with spaces around it: "not a tabulator - the cast ballots".
 - **TDP-512** Introduce a list with a full sentence ending in a colon.
 
 ## Markup
