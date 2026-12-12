@@ -145,7 +145,7 @@ Filters and groupings are specified by the user directly with the tally report b
 
 If there are no groupings specified, there is only one set of tallies. If the precinct grouping is specified, there will be tallies for each precinct. If multiple groupings are specified, the possible resulting groupings need to be calculated. For example, if the precinct and ballot style groupings are both specified, only some combinations are possible because not all ballot styles exist in all precincts. If filters are specified, they may rule out certain groupings. For example, if the precinct grouping is specified but only Precinct A and Precinct B are included by the filter, then the Precinct C grouping will be excluded.
 
-If batch or scanner parameters are included, then VxAdmin will not attempt to compute the possible groupings because they may be too numerous. The potential groups will be created opportunistically during tallying.
+If batch, scanner or polling place parameters are included, then VxAdmin will not attempt to compute the possible groupings because they may be too numerous. The potential groups will be created opportunistically during tallying.
 
 The purpose of computing the groups when possible, rather than always creating groups opportunistically, is to know which zero tallies to expect. When tallies are grouped by precinct, VxAdmin generates empty results for Precinct A even if no ballots for Precinct A were cast.
 
