@@ -13,6 +13,7 @@ In addition to the full election report, VxAdmin exports reports filtered or gro
 * Ballot Style
 * Precinct
 * Voting Method
+* Polling Place
 * Scanner
 * Batch
 * District (filtering only)
