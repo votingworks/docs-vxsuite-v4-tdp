@@ -2,7 +2,7 @@
 
 If this is the first time that a VotingWorks application has been installed to a machine, the machine boots into a basic configuration wizard. If the machine has been previously configured with a certified VotingWorks application of the same type, this wizard is skipped.
 
-Most of the steps are self-explanatory; "Step 1: Set Machine ID", "Step 4: Create Machine Cert", and, on VxAdmin and VxCentralScan, "Step 6: Network Configuration" are explained below.
+Most of the steps are self-explanatory; "Step 1: Set Machine ID", "Step 4: Create Machine Cert", on VxAdmin, "Step 5: Set Machine State", and, on VxAdmin and VxCentralScan, "Step 7: Network Configuration" are explained below.
 
 ## Setting Machine ID
 
@@ -47,6 +47,18 @@ Because the machine is certified at a facility other than a VotingWorks facility
 3. Wait for VotingWorks to prepare a certificate from each request and send it back: a `cert-<machine-id>.pem` file, and for VxAdmin and VxCentralScan, a `cert-<machine-id>-strongswan.pem` file as well. These files also do not contain any private information, so they can be shared over the internet.
 4. Copy the `cert-<machine-id>.pem` file, and for VxAdmin and VxCentralScan the `cert-<machine-id>-strongswan.pem` file, onto the VxCertifier USB drive, in the same `certs/` directory that contained the certificate signing requests.
 5. Re-insert the USB drive into the machine and press Enter. The wizard continues.
+
+## Setting Machine State
+
+On VxAdmin, the wizard then prompts for the machine state:
+
+{% code overflow="wrap" %}
+```
+Enter Machine State (e.g. MI, or DEMO for test/demo machines; press enter for <default>):
+```
+{% endcode %}
+
+The default is the state from the jurisdiction entered earlier, or `DEMO` for `vx.test`. Press Enter to accept it, then enter `y` to confirm. VotingWorks can change the machine state later from the vendor menu.
 
 On VxAdmin, the next step is to program the first system administrator card. Record the displayed PIN.
 
