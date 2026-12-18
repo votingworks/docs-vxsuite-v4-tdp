@@ -156,16 +156,16 @@ The election-specific `ballotStrings` recognized by the system are the following
 | Description           | Key                  | Value                                                                                                               |
 | --------------------- | -------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | Ballot Language       | `ballotLanguage`     | `string`                                                                                                            |
-| Ballot Style IDs      | `ballotStyleId`      | key-value pairs, [Ballot Style](vxsuite-election-definition.md#ballot-style) IDs mapped to names                    |
+| Candidate Designations | `candidateDesignation` | key-value pairs, [Candidate](vxsuite-election-definition.md#candidate) IDs mapped to designations                |
 | Candidate Names       | `candidateName`      | key-value pairs, [Candidate](vxsuite-election-definition.md#candidate) IDs mapped to names                          |
 | Contest Descriptions  | `contestDescription` | key-value pairs, [Contest](vxsuite-election-definition.md#contest) IDs mapped to descriptions                       |
 | Contest Option Labels | `contestOptionLabel` | key-value pairs, [Ballot Measure Contest Option](vxsuite-election-definition.md#ballot-measure-contest-option) IDs mapped to labels |
 | Contest Terms         | `contestTerm`        | key-value pairs, [Contest](vxsuite-election-definition.md#contest) IDs mapped to term descriptions                  |
 | Contest Titles        | `contestTitle`       | key-value pairs, [Contest](vxsuite-election-definition.md#contest) IDs mapped to titles                             |
-| County Name           | `countyName`         | `string`                                                                                                            |
 | District Names        | `districtName`       | key-value pairs, [District](vxsuite-election-definition.md#district) IDs mapped to names                            |
 | Election Date         | `electionDate`       | `string`                                                                                                            |
 | Election Title        | `electionTitle`      | `string`                                                                                                            |
+| Jurisdiction Name     | `jurisdictionName`   | `string`                                                                                                            |
 | Party Full Names      | `partyFullName`      | key-value pairs, [Party](vxsuite-election-definition.md#party) IDs mapped to their full names                       |
 | Party Names           | `partyName`          | key-value pairs, [Party](vxsuite-election-definition.md#party) IDs mapped to their short names                      |
 | Polling Place Names   | `pollingPlaceName`   | key-value pairs, [Polling Place](vxsuite-election-definition.md#polling-place) IDs mapped to names                  |
