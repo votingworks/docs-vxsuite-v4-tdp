@@ -58,7 +58,7 @@ Enter Machine State (e.g. MI, or DEMO for test/demo machines; press enter for <d
 ```
 {% endcode %}
 
-The default is the state from the jurisdiction entered earlier, or `DEMO` for `vx.test`. Press Enter to accept it, then enter `y` to confirm. VotingWorks can change the machine state later from the vendor menu.
+The default is the state from the jurisdiction entered earlier, or `DEMO` for `vx.test`. Press Enter to accept it, then enter `y` to confirm. VotingWorks can change it later.
 
 On VxAdmin, the next step is to program the first system administrator card. Record the displayed PIN.
 
