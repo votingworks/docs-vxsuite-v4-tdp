@@ -13,7 +13,7 @@ The VotingWorks voting system (also known as **VxSuite**) consists of six primar
 
 Voters mark paper [bubble ballots](system-overview/hand-marked-ballots.md) (pre-printed or printed on VxPrint) by hand or use ballot-marking devices (VxMark & VxMarkScan) to mark and print ballots. Ballots are read and counted by tabulating devices (VxScan & VxCentralScan), which create [cast vote records](system-overview/cast-vote-records.md) for adjudication and aggregation on VxAdmin. VotingWorks considers read and counted ballots as the same.
 
-An election begins with generating an [election package](system-overview/election-package/) and [bubble ballots](system-overview/hand-marked-ballots.md) using an external system or, where the machine supports it, by defining the election on VxAdmin.
+An election begins with generating an [election package](system-overview/election-package/) and [bubble ballots](system-overview/hand-marked-ballots.md) using an external system or, when VxAdmin is configured to support it, by defining the election on VxAdmin.
 
 ## VxAdmin
 
