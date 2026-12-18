@@ -34,6 +34,18 @@ If manual results have been added, they are included in the tally report alongsi
 
 <figure><img src="../../.gitbook/assets/vxadmin-manual-results-tally-report.png" alt="Printed tally report with scanned, manual and total columns for each contest" width="375"><figcaption><p>Tally report with manual results</p></figcaption></figure>
 
+## Redacted Results
+
+If `redactTallyReportsBelowMinimumBallotCount` is set in the [system settings](../election-package/system-settings.md), VxAdmin redacts the results of each contest with more than zero but fewer than `tallyReportMinimumBallotCount` ballots cast. Redaction is decided per contest and per report section, so one section of a grouped report can be redacted while another is not. A redacted contest:
+
+* Shows its number of ballots cast.
+* Shows "–" in place of the votes for each contest option and the overvote and undervote counts.
+* Lists every official candidate and, if the contest allows write-ins, a single "Write-In" row, so the rows do not reveal which write-in candidates received votes.
+
+A report with any redacted contest has a "Results Redacted" banner below its header. Redaction applies to the printed report, the PDF export and the [CSV export](csv-exports.md#tally-report-csv-structure). An election manager can turn redaction off for a single report in the Tally Report Builder, and VxAdmin logs that the report was printed or exported without redaction.
+
+<figure><img src="../../.gitbook/assets/vxadmin-tally-report-redacted-printed.png" alt="Printed tally report filtered to one precinct with a Results Redacted banner and redacted contest results" width="375"><figcaption><p>Tally report with redacted results</p></figcaption></figure>
+
 ## Write-In Candidate Aggregation
 
 If VxAdmin is in [Qualified Write-In Mode](../vxadmin-function.md#qualified-write-in-mode), all qualified write-ins are listed regardless of their vote totals. If VxAdmin is in [Open Write-In Mode](../vxadmin-function.md#open-write-in-mode), write-in candidates are only explicitly listed if they have a winning vote total. Other write-ins are consolidated as "Write-In" or, if there are explicitly listed write-in candidates, "Other Write-In".
