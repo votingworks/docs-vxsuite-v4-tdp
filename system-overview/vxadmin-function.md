@@ -4,12 +4,32 @@ VxAdmin acts as the election setup hub at the beginning of the election and the 
 
 ## Configuration and Election Packages
 
-Only a [system administrator](user-roles.md#system-administrator-role) can authenticate onto an unconfigured VxAdmin and configure it with an election package from an external system. The election package must be loaded via a USB drive. The election package must be a valid `.zip` [election-package](election-package/ "mention"). If the election package zip file, election definition file, system settings file, or metadata file are not valid, VxAdmin surfaces an error to the user.
+Only a [system administrator](user-roles.md#system-administrator-role) can authenticate onto an unconfigured VxAdmin and configure it, either with an election package from an external system or, when configured to support it, by finalizing an election definition created on VxAdmin (see [#election-definition](vxadmin-function.md#election-definition "mention")). An election package from an external system must be loaded via a USB drive. The election package must be a valid `.zip` [election-package](election-package/ "mention"). If the election package zip file, election definition file, system settings file, or metadata file are not valid, VxAdmin surfaces an error to the user.
 
 Once VxAdmin is configured, system administrators and election managers can export configuration packages. A configuration package is a signed election package: the same as the imported election package but accompanied by a digital signature, which ensures that the election package was validated by a certified VxAdmin. VxCentralScan, VxMark, VxMarkScan, VxPrint, and VxScan _must be configured with a configuration package_, and unsigned election packages will be rejected.
 
 {% hint style="info" %}
 **User Manual References:** [Configure VxAdmin](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxadmin-system-setup/configure-vxadmin "mention") & [Save the Configuration Package](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxadmin-system-setup/save-election-package "mention")
+{% endhint %}
+
+## Election Definition
+
+When VxAdmin is configured to support election definition, a system administrator can define the election on VxAdmin instead of loading an election package. Only a system administrator can reach the election definition functions, and only one election definition can be in progress at a time.
+
+**Creating:** on an unconfigured VxAdmin, the system administrator starts either an empty election definition or a copy of an election definition file or election package from a USB drive. A copy is given new IDs for its districts, precincts, parties, contests, and candidates, so the election package built from it has a different ballot hash than the original. A copied election package's system settings carry over; otherwise, the system settings for the machine's state apply.
+
+**Editing:** the system administrator enters the election information, districts, precincts, polling places, parties, and contests. VxAdmin derives the ballot styles from them.
+
+**Translations and audio:** for each ballot language other than English, VxAdmin saves the election's strings to a USB drive as a CSV file and loads the translated file back. When VxAdmin is configured to support audio, it likewise saves the strings of each ballot language, English included, to a ZIP file and loads back a recorded MP3 clip for each string. A loaded translation or clip whose source text later changes is no longer used.
+
+**Proofing:** VxAdmin renders a proof of any ballot style, which can be viewed, saved to a USB drive as a PDF, or printed. A ballot style in a language without translations cannot be rendered.
+
+**Finalizing:** after checking that the election definition is complete, VxAdmin locks it against editing, renders every ballot, and builds the election package, which needs a translation of every string and, when VxAdmin is configured to support audio, a clip of every string in every ballot language. VxAdmin configures itself with the built package through the same validation as an election package loaded from a USB drive. The rendered official ballots, and test ballots when VxAdmin is configured to include them, are kept on VxAdmin and can be saved to a USB drive. While a build is running, VxAdmin refuses to be configured from a USB drive or unconfigured.
+
+When the feature is enabled and VxAdmin is configured with an election package from a USB drive, the configured election can be viewed in the election definition area but not edited.
+
+{% hint style="info" %}
+**User Manual References:** [Create an Election](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxadmin-election-design/create-an-election "mention"), [Translate the Election](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxadmin-election-design/translate-the-election "mention"), [Add Audio](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxadmin-election-design/add-audio "mention"), [Proof Ballots](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxadmin-election-design/proof-ballots "mention") & [Finalize the Election](https://app.gitbook.com/s/Blk9V7L3xSoGDrocz6MA/vxadmin-election-design/finalize-the-election "mention")
 {% endhint %}
 
 ## Smart Card Management
